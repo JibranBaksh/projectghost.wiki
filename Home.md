@@ -5,5 +5,3 @@
    and Games.</p>
 
 <p>I hope you enjoy our work.</p>
-
-<p> This repository consists of two projects.</p>
