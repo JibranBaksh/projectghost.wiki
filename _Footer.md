@@ -1,0 +1,1 @@
+Copyright Project Ghost, 2019
