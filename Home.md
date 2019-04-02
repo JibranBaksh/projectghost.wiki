@@ -1,4 +1,4 @@
-# Welcome to the HTML5-Webpages-Games wiki!
+# Welcome to Project Ghost Wiki!
 ***
 <p>The aim of this repository and its projects is to <br> 
    document and store the creation of basic webpages <br> 
